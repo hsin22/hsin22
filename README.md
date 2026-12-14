@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hsin22/hsin22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hsin.
 
-Here are some ideas to get you started:
+Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning, building, and exploring.*
+
+</div>
+
+<br>
+
+## 01 / About
+
+Interested in AI, software development, and blockchain.
+
+## 02 / Coursework
+
+- Operating Systems
+- Algorithms
+- Data Structures
+- Computer Graphics
+- Blockchain
+
+## 03 / Projects
+
+- **TicketGo** — Event Ticketing System
+
+## 04 / Research
+
+AI-based Marine Safety & Human Behavior Recognition
+
+---
+
+<div align="center">
+
+<sub>Always a work in progress.</sub>
+
+</div>
